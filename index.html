@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SmartCart — discover, shop and sell products in one place." />
+  <title>SmartCart — Discover More. Shop Smarter.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement-bar">A smarter way to shop <span>·</span> Discover something you’ll love today</div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="SmartCart home">
+      <span class="brand-mark">S</span>
+      <span>smart<span class="brand-light">cart</span><small>MARKETPLACE</small></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#sell">Sell with us</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button search-toggle" id="focusSearch" aria-label="Focus search">⌕</button>
+      <button class="icon-button" id="accountButton" aria-label="Account">♙</button>
+      <button class="cart-button" id="openCart" aria-label="Open shopping cart">
+        <span class="cart-icon">♧</span><span class="cart-label">Cart</span><span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE SMARTER MARKETPLACE</div>
+        <h1>Find your next<br><em>favourite thing.</em></h1>
+        <p class="hero-description">From everyday essentials to little luxuries, explore a world of products picked for the way you live.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#shop">Explore collection <span>↗</span></a>
+          <a class="text-link" href="#sell">Start selling <span>→</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack"><span>J</span><span>M</span><span>A</span><span>+</span></div>
+          <div><strong>Made for curious shoppers</strong><small>One place. More possibilities.</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-main">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1100&q=85" alt="Red and white sneaker" />
+        </div>
+        <div class="hero-floating-card">
+          <span class="floating-icon">✦</span>
+          <div><strong>Good finds live here.</strong><small>Explore the edit</small></div>
+          <span class="floating-arrow">↗</span>
+        </div>
+        <div class="hero-side-note">CURATED FOR EVERYDAY LIVING <span>✳</span></div>
+        <div class="hero-orbit"></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>✧</span> Thoughtful finds</div>
+      <div><span>↗</span> Easy discovery</div>
+      <div><span>◇</span> Independent sellers</div>
+      <div><span>◎</span> Shopping made simple</div>
+    </section>
+
+    <section class="section-wrap category-section" id="categories">
+      <div class="section-heading">
+        <div><div class="eyebrow">BROWSE YOUR WAY</div><h2>Explore categories<span class="period">.</span></h2></div>
+        <a class="text-link" href="#shop">View all products <span>→</span></a>
+      </div>
+      <div class="category-grid" id="categoryGrid">
+        <button class="category-card category-electronics" data-category="Electronics">
+          <span class="category-number">01</span><span class="category-symbol">⌁</span><strong>Electronics</strong><small>Gadgets & tech</small><span class="category-arrow">↗</span>
+        </button>
+        <button class="category-card category-fashion" data-category="Fashion">
+          <span class="category-number">02</span><span class="category-symbol">◒</span><strong>Fashion</strong><small>Wear your style</small><span class="category-arrow">↗</span>
+        </button>
+        <button class="category-card category-home" data-category="Home">
+          <span class="category-number">03</span><span class="category-symbol">⌂</span><strong>Home & living</strong><small>Make it yours</small><span class="category-arrow">↗</span>
+        </button>
+        <button class="category-card category-beauty" data-category="Beauty">
+          <span class="category-number">04</span><span class="category-symbol">✳</span><strong>Beauty</strong><small>Everyday care</small><span class="category-arrow">↗</span>
+        </button>
+        <button class="category-card category-sports" data-category="Sports">
+          <span class="category-number">05</span><span class="category-symbol">◎</span><strong>Sports</strong><small>Move your way</small><span class="category-arrow">↗</span>
+        </button>
+        <button class="category-card category-books" data-category="Books">
+          <span class="category-number">06</span><span class="category-symbol">▤</span><strong>Books</strong><small>Ideas to explore</small><span class="category-arrow">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-wrap">
+        <div class="section-heading shop-heading">
+          <div><div class="eyebrow">THE SMARTCART EDIT</div><h2>Popular right now<span class="period">.</span></h2><p class="section-subtitle">A few good things to get you started.</p></div>
+          <div class="shop-controls">
+            <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products" /></label>
+            <select id="sortSelect" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-low">Price: Low to high</option>
+              <option value="price-high">Price: High to low</option>
+              <option value="name">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+        <div class="filter-row" id="filterRow">
+          <button class="filter-chip active" data-filter="All">All products</button>
+          <button class="filter-chip" data-filter="Electronics">Electronics</button>
+          <button class="filter-chip" data-filter="Fashion">Fashion</button>
+          <button class="filter-chip" data-filter="Home">Home & living</button>
+          <button class="filter-chip" data-filter="Beauty">Beauty</button>
+          <button class="filter-chip" data-filter="Sports">Sports</button>
+          <button class="filter-chip" data-filter="Books">Books</button>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state hidden" id="emptyState"><span>⌕</span><h3>No products found</h3><p>Try a different search or category.</p><button class="secondary-button" id="clearFilters">Clear filters</button></div>
+      </div>
+    </section>
+
+    <section class="sell-banner section-wrap" id="sell">
+      <div class="sell-copy">
+        <div class="eyebrow">YOUR STORE STARTS HERE</div>
+        <h2>Have something<br>good to share?</h2>
+        <p>Turn your products into someone else’s next great find. Add a listing to the SmartCart marketplace in just a few steps.</p>
+        <button class="light-button" id="openSellModal">List a product <span>↗</span></button>
+      </div>
+      <div class="sell-art">
+        <div class="sell-circle circle-one"></div><div class="sell-circle circle-two"></div>
+        <div class="sell-box"><span>SC</span><small>GOOD FINDS<br>GO PLACES</small></div>
+        <div class="sell-sticker">SELL<br>SMARTER ↗</div>
+      </div>
+    </section>
+
+    <section class="section-wrap newsletter-section">
+      <div><div class="eyebrow">A LITTLE INSPIRATION, OCCASIONALLY</div><h2>Good finds, in your inbox.</h2><p>Get updates when something interesting lands.</p></div>
+      <form class="newsletter-form" id="newsletterForm"><input type="email" id="newsletterEmail" placeholder="Your email address" required aria-label="Your email address"><button type="submit">Join the list <span>→</span></button></form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-main">
+      <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">S</span><span>smart<span class="brand-light">cart</span><small>MARKETPLACE</small></span></a><p>A thoughtful marketplace for<br>everyday discoveries.</p></div>
+      <div class="footer-column"><strong>Explore</strong><a href="#shop">Shop all</a><a href="#categories">Categories</a><a href="#sell">Sell with us</a></div>
+      <div class="footer-column"><strong>SmartCart</strong><a href="#home">About the concept</a><a href="#shop">Popular products</a><a href="mailto:hello@smartcart.example">Contact</a></div>
+      <div class="footer-note"><span>SHOP A LITTLE SMARTER.</span><strong>Discover more.<br>Live well.</strong></div>
+    </div>
+    <div class="section-wrap footer-bottom"><span>© 2026 SmartCart. Prototype project.</span><span>Designed for a smarter way to shop.</span></div>
+  </footer>
+
+  <div class="overlay hidden" id="overlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><span class="eyebrow">YOUR SELECTION</span><h2>Your cart</h2></div><button class="close-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="subtotal-row"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><p>Shipping and taxes are calculated at checkout.</p><button class="primary-button full-button" id="checkoutButton">Continue to checkout <span>→</span></button><button class="text-link continue-shopping" id="continueShopping">Continue shopping</button></div>
+  </aside>
+
+  <div class="modal hidden" id="productModal" role="dialog" aria-modal="true" aria-label="Product details">
+    <button class="modal-close" data-close-modal aria-label="Close">×</button><div id="productModalContent"></div>
+  </div>
+
+  <div class="modal form-modal hidden" id="sellModal" role="dialog" aria-modal="true" aria-labelledby="sellModalTitle">
+    <button class="modal-close" data-close-modal aria-label="Close">×</button>
+    <div class="eyebrow">SELL ON SMARTCART</div><h2 id="sellModalTitle">Create a listing.</h2><p class="modal-intro">Add a few details to introduce your product to shoppers.</p>
+    <form id="sellForm" class="stacked-form">
+      <label>Product name<input id="sellName" type="text" maxlength="70" placeholder="e.g. Everyday backpack" required></label>
+      <div class="form-two-col"><label>Price (₹)<input id="sellPrice" type="number" min="1" step="1" placeholder="1499" required></label><label>Category<select id="sellCategory" required><option value="">Choose category</option><option>Electronics</option><option>Fashion</option><option>Home</option><option>Beauty</option><option>Sports</option><option>Books</option><option>Other</option></select></label></div>
+      <label>Image URL <span class="optional-label">optional</span><input id="sellImage" type="url" placeholder="https://example.com/product.jpg"></label>
+      <label>Description<textarea id="sellDescription" rows="3" maxlength="240" placeholder="Tell shoppers what makes it useful..." required></textarea></label>
+      <button class="primary-button full-button" type="submit">Publish listing <span>↗</span></button>
+      <p class="form-note">Prototype note: listings are saved in this browser only.</p>
+    </form>
+  </div>
+
+  <div class="modal form-modal hidden" id="accountModal" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+    <button class="modal-close" data-close-modal aria-label="Close">×</button>
+    <div class="eyebrow">WELCOME TO SMARTCART</div><h2 id="accountTitle">Your account.</h2><p class="modal-intro">This is a front-end demo sign-in screen.</p>
+    <form id="accountForm" class="stacked-form"><label>Email address<input id="accountEmail" type="email" placeholder="you@example.com" required></label><label>Password<input id="accountPassword" type="password" minlength="4" placeholder="At least 4 characters" required></label><button class="primary-button full-button" type="submit">Sign in <span>→</span></button></form>
+    <p class="form-note">No real account is created and no details are sent to a server.</p>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
